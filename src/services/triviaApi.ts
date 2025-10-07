@@ -7,10 +7,6 @@ import type {
 } from '../types/trivia.types';
 
 const BASE_URL = 'https://opentdb.com';
-const API_DELAY = 5000; // 5 seconds between requests to respect rate limiting
-
-// Helper function to delay execution
-const delay = (ms: number) => new Promise(resolve => setTimeout(resolve, ms));
 
 // Fetch all available categories with caching
 export const fetchCategories = async (): Promise<Category[]> => {

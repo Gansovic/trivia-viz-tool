@@ -33,12 +33,12 @@ const DifficultyDistributionChart: React.FC<
     <ResponsiveContainer width="100%" height={400}>
       <PieChart>
         <Pie
-          data={filteredData}
+          data={filteredData as any}
           cx="50%"
           cy="50%"
           labelLine={false}
-          label={({ difficulty, percent }) =>
-            `${difficulty}: ${(percent * 100).toFixed(0)}%`
+          label={(props: any) =>
+            `${props.difficulty}: ${(props.percent * 100).toFixed(0)}%`
           }
           outerRadius={120}
           fill="#8884d8"
